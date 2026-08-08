@@ -1,0 +1,8 @@
+hermes/
+perplexity/
+gemini/
+*.crossref.json
+Zotero/
+.DS_Store
+.obsidian/
+*.log

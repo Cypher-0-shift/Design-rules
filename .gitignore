@@ -6,3 +6,6 @@ Zotero/
 .DS_Store
 .obsidian/
 *.log
+
+# Disable GitHub Actions
+.github/workflows/

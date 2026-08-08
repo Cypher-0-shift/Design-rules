@@ -256,3 +256,48 @@ Give me:
 ---
 
 *Built from 12 theories × 14 digital concepts × 11 books × 14 behavior maps × 25 B2B rules = 200+ principles distilled to 28 actionable rules*
+
+## B2B UX Rules
+
+### Phase 1: B2B UX & Decision Making
+- **Rule 1: Design for the long haul.** Support long, complex purchase decisions by providing comprehensive compatibility information and technical specifications upfront.
+- **Rule 2: Write dual-audience content.** Ensure your service pages speak to both executive decision-makers (focusing on ROI and business goals) and technical end-users (focusing on integrations and specs).
+- **Rule 3: Don't gatekeep initial research.** Never hide crucial product information or basic specifications behind lead-generation forms, as this generates skepticism and frustrates users.
+
+### Phase 2: Trust, Credibility & Pricing
+- **Rule 4: Be transparent with pricing.** Display starting prices, ranges, or comparison tables to anchor user expectations and alleviate corporate budget anxieties.
+- **Rule 5: Highlight upgrade value.** Capitalize on loss aversion by clearly showing what extra features the more expensive service packages include.
+- **Rule 6: Prove you are real.** Always list authentic contact information, including physical addresses, phone numbers, and direct emails, rather than relying solely on automated forms or chatbots.
+
+### Phase 3: Impressions & Cognition
+- **Rule 7: Survive the 10-second judgment.** You must clearly communicate your agency's value proposition within the first 10 seconds, or users will leave.
+- **Rule 8: Optimize for 0.1-second reactions.** Ensure your interface elements (like menus and hover states) react within 0.1 seconds so the user feels they are directly manipulating the site.
+- **Rule 9: Leverage the aesthetic-usability effect.** Invest heavily in premium visual design; users inherently perceive attractive interfaces as functioning better and will be more forgiving of minor flaws.
+
+### Phase 4: IA, Navigation & Mobile UX
+- **Rule 10: Ban the desktop hamburger menu.** Never hide your primary navigation behind a hamburger icon on desktop screens; visible navigation helps users instantly understand the scope of your services.
+- **Rule 11: Implement 2D mega menus.** For complex service offerings, use mega menus to group options logically so users can see all lower-level site pages at a glance without scrolling.
+- **Rule 12: Ditch the 3-click rule.** Prioritize minimizing interaction cost (mental effort and task complexity) over arbitrarily trying to keep all navigation within three clicks.
+
+### Phase 5: Homepages & Hero Sections
+- **Rule 13: Kill the carousel.** Completely eliminate auto-forwarding carousels. Users ignore them due to banner blindness, and the automatic movement prevents them from reading.
+- **Rule 14: Use a static hero.** Replace carousels with a single, highly focused static hero image featuring a clear value proposition.
+- **Rule 15: Banish generic link labels.** Use highly specific, descriptive labels for buttons and links (e.g., avoid "Learn More" or "Click Here") so users know exactly what to expect before they click.
+
+### Phase 6: Hierarchy, Color & Accessibility
+- **Rule 16: Follow the 60-30-10 color rule.** Balance your UI by using 60% neutral dominant colors, 30% secondary brand colors, and reserving a 10% accent color strictly for primary calls to action.
+- **Rule 17: Darken backgrounds behind text.** Always apply a subtle radial gradient or overlay when placing text over background images to ensure you meet the 4.5:1 accessibility contrast ratio.
+- **Rule 18: Never rely solely on color.** Provide multiple visual cues (such as thick borders, caution icons, and text) to indicate errors or focus states, ensuring the site is usable for color-blind visitors.
+
+### Phase 7: Eye Tracking & Scanning
+- **Rule 19: Design for scanning, not reading.** Assume users will not read your copy word-for-word, as 79% of users strictly scan new web pages.
+- **Rule 20: Break the F-pattern.** Prevent users from missing content on the right side of the screen by breaking up "walls of text" with bold subheadings and highlighted keywords.
+
+### Phase 8: Content Strategy & Forms
+- **Rule 21: Write in the Inverted Pyramid.** Always state the conclusion, main point, or ultimate business outcome first, followed by the supporting technical details.
+- **Rule 22: Frontload your keywords.** Start your headings, paragraphs, and bullet points with information-carrying words so they are immediately caught during a scan.
+- **Rule 23: Slash your word count.** Edit ruthlessly; writing for the web generally requires half the word count of conventional print writing.
+
+### Phase 9: CRO & Usability Testing
+- **Rule 24: Watch what they do, not what they say.** During usability testing, be aware that the aesthetic-usability effect may cause users to praise your site's colors even while they are actively failing to complete a task.
+- **Rule 25: Probe beyond the visual layer.** Distance yourself from the design during testing and ask qualitative questions (e.g., "What made this difficult to read?") to bypass false praise and uncover real architectural flaws.

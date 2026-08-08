@@ -1,4 +1,5 @@
 import os
+import sys
 import json
 import re
 from pathlib import Path
@@ -286,10 +287,12 @@ GIVE ME:
             final_md += f"- **[{source}]** {content}\n"
         final_md += "\n"
 
-    with open(output_path, 'w', encoding='utf-8') as f:
-        f.write(final_md)
-        
-    print(f"Success! DESIGN_RULES.md created at {output_path}")
+    if "--dry-run" in sys.argv:
+        print("Dry run complete. Skipping file write.")
+    else:
+        with open(output_path, 'w', encoding='utf-8') as f:
+            f.write(final_md)
+        print(f"Success! DESIGN_RULES.md created at {output_path}")
 
 if __name__ == "__main__":
     main()
